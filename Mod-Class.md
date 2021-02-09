@@ -28,3 +28,6 @@ Name should be equivalent to the name given in mod.json
 * `List<UnityEngine.Assetbundle> GetAssetBundles()` - Finds all loaded `Assetbundle`s in the mod instance.
 * `UnityEngine.Object GetObjectFromBundle(string objectName, string bundleName)` - Will attempt to find a bundle by `bundleName` and then locate an object called `objectName` inside of it and return it as UnityEngine.Object. **WILL ONLY FIND LOADED ASSETS IN MOD.JSON**
 * `UnityEngine.Object GetObject(string objectName)` - Will locate an object by the name of `objectName`, this will search all loaded bundles and is very inefficient. **WILL ONLY FIND LOADED ASSETS IN MOD.JSON**
+
+
+[Next Mod.Bundle Class](https://github.com/johnnyg-git/UULoader/wiki/Mod.Bundle-Class)
