@@ -16,3 +16,5 @@ Or you will call `UULoaderMain.GetBundle(string bundleName)`. This static method
 ### Methods
 * `UnityEngine.Object GetObject(string objectName)` - Will attempt to find a specific loaded asset by the name of `objectName`
 * `bool Contains(string objectName)` - Will check if the bundle contains any loaded assets by the name of `objectName`
+
+[Next: Mod Folders](https://github.com/johnnyg-git/UULoader/wiki/Mod-Folders)
