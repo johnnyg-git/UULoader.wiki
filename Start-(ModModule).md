@@ -1,4 +1,3 @@
-# Start (ModModule)
 To start off, you must make a class that inherits from `ModModule`. This is done so that the mod loader can find your class and create an instance of it when needed. (This class cannot be static however it does not matter if it is public or private)
 
 `ModModule` inherits from `MonoBehaviour` and an instance will be created as soon as the Mod Loader has loaded and all modded assets are loaded. This means that you will have straight access to the main Unity thread and all aspects of a `MonoBehaviour` such as Update, Awake and all the rest.
