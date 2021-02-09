@@ -17,6 +17,6 @@ public class Example : ModModule
     }
 }
 ```
-
+[More advanced example](https://github.com/johnnyg-git/UULoader/tree/main/UULoader/UUExampleMod)
 
 [Next: Mod Class](https://github.com/johnnyg-git/UULoader/wiki/Mod-Class)
