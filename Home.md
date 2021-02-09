@@ -5,3 +5,5 @@ An example can be found in the source code, this was made for Unity 2017 or belo
 ## Contents
 1. Home
 2. [Start](https://github.com/johnnyg-git/UULoader/wiki/Start-(ModModule))
+3. [Mod Class](https://github.com/johnnyg-git/UULoader/wiki/Mod-Class)
+4. [Mod.Bundle Class](https://github.com/johnnyg-git/UULoader/wiki/Mod.Bundle-Class)
